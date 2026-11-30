@@ -29,4 +29,4 @@ Creado por **alexis fernandez**.
 
 GitHub: [Soyalexis7w0](https://github.com/Soyalexis7w0)
 ---
-## ¡Gracias por visitar Hi My Friends!
+## ¡Gracias por visitar a los dinamitas!
