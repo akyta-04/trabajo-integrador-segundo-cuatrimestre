@@ -1,5 +1,6 @@
 ## Codigo de instituto
 
+´´´sql
 CREATE DATABASE IF NOT EXISTS Instituto_Educativo;
 USE Instituto_Educativo;
 
@@ -204,3 +205,6 @@ JOIN divisiones d
     ON i.id_division = d.id_division
 JOIN cursos c
     ON d.id_curso = c.id_curso;
+
+
+´´´
