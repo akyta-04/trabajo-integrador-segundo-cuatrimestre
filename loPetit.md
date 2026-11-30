@@ -28,9 +28,5 @@ El objetivo es crear un espacio sencillo, amigable y fácil de utilizar.
 Creado por **alexis fernandez**.
 
 GitHub: [Soyalexis7w0](https://github.com/Soyalexis7w0)
-
-## 📄 Licencia
-
-Este proyecto es de uso personal y educativo. Podés agregar una licencia si decidís compartirlo públicamente.
 ---
-¡Gracias por visitar Hi My Friends!
+## ¡Gracias por visitar Hi My Friends!
